@@ -1,0 +1,8 @@
+{
+  "name": "o-pesquisador-pdf",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "marked": "^18.0.0"
+  }
+}
